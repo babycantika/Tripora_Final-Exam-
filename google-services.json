@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "90568688233",
+    "project_id": "tripora-c046c",
+    "storage_bucket": "tripora-c046c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:90568688233:android:376b87832383343fef98f8",
+        "android_client_info": {
+          "package_name": "com.example.tripora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6vLbLslZ7ZT2wqPdRUykRrCKen9OLqz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
